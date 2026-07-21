@@ -137,11 +137,11 @@ https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME
 
 ## 📫 Connect with Me
 
-LinkedIn: YOUR_LINKEDIN
+LinkedIn: https://www.linkedin.com/in/varaprasad-anumanda-281ab9255
 
-Portfolio: YOUR_BEHANCE
+Portfolio: https://www.behance.net/anumandlavaram1
 
-Email: YOUR_EMAIL
+Email: varam185@gmail.com
 
 ---
 
